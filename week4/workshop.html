@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>สมัครสมาชิก</h2>
+    
+    <form action="" style="border: 1px dashed; width: 40%;padding: 20px;">
+        <fieldset>
+            <legend>ข้อมูลทั่วไป</legend>
+        <div style="margin: 10px;">
+            <label for="name">ชื่อ-นามสกุล*:</label>
+            <input type="text" name="fname" required>
+        </div>
+        <div style="margin: 10px;">
+            <label for="name">เลขบัตรประชาชน (13)หลัก:</label>
+            <input type="text" name="fname">
+        </div>
+        <div style="margin: 10px;">
+            <label for="birthday">วันเกิด:</label>
+            <input type="date" name="birthday">
+        </div>
+        <div style="margin: 10px;">
+            <label for="age">อายุ:</label>
+            <input type="age" name="age" min="10" max="120" step="1"> 
+        </div>
+        <div style="margin: 10px;">
+            <label for="gender">เพศ:</label>
+            <input type="radio" name="gender" value="ชาย">ชาย
+            <input type="radio" name="gender" value="หญิง">หญิง
+            <input type="radio" name="gender" value=" LGBTQ+">LGBTQ+
+            <input type="radio" name="gender" value=" ไม่ระบุ">ไม่ระบุ
+        </div>
+        </fieldset>
+        <fieldset>
+           <legend>ข้อมูลติดต่อ</legend>
+        <div style="margin: 10px;">
+            <label for="emil">อีเมล*:</label>
+            <input type="email" name="email" required>
+        </div>
+        <div style="margin: 10px;">
+            <label for="phone">เบอร์โทร:</label>
+            <input type="tel" name="phone">
+        </div>
+        <div style="margin: 10px;">
+            <label for="rname">เว็บไซต์ส่วนตัว:</label>
+            <input type="tel" name="phone">
+        </div>
+    </fieldset>
+    <fieldset>
+          <legend>ทักษะเเละความสามารถ</legend>
+        <div style="margin: 10px;" >
+            <label for="gender">ทักษะที่ถนัด:</label>
+            <input type="checkbox" name="gender" value="Confing">Confing
+            <input type="checkbox" name="gender" value="Design">Design
+            <input type="checkbox" name="gender" value="Marketing">Marketing
+        </div>
+        <div style="margin: 10px;">
+            <label for="province">เครื่องมือที่ใช้บ่อย:</label>
+            <select name="province">
+             <option value="">กรุณาเลือกเครื่องมือ</option>
+             <option value="">photoshop</option>
+             <option value="">figma</option>
+             <option value="">visual studio code</option>
+             <option value="">google sheels</option>
+             </select>
+        </div>
+       <div style="margin: 10px;">
+            <label for="color">สีประจำตัว:</label>
+            <input type="color" name="color"> 
+       </div>
+        <div style="margin: 10px;">
+            <label for="skill">ระดับความชำนาญ:</label>
+            <input type="range"> 
+        </div>
+    </fieldset>
+    <fieldset>
+    <legend>เอกสารเเนบ</legend>
+        <div style="margin: 10px;">
+            <label for="profile">รูปถ่ายโปรไฟล์:</label>
+            <input type="file" name="profile"> 
+        </div>
+        <div style="margin: 10px;">
+            <label for="PDF">เเนบประวัติย่อ(PDF):</label>
+            <input type="file" name="PDF"> 
+        </div>
+    </fieldset>
+    <fieldset>
+    <legend>ข้อเสนอเเนะเพิ่มเติม</legend>
+        <div style="margin: 10px;">
+            <legend>อยากให้โครงการนี้มีอะไรบ้าง?</legend>
+            <textarea name="comment" rows="4" cols="30" placeholder="เเสดงความคิดเห็นที่"></textarea>
+        </div>
+    </fieldset>
+    <div>
+        <input type="submit" value="สมัครสมาชิก">
+        <input type="reset" value="ล้างข้อมูล">
+    </div>
+    </form>
+</body>
+</html>

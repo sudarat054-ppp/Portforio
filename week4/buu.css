@@ -1,0 +1,32 @@
+*{
+    font-family:"prompt", sans-serif;
+    background-color: aquamarine (247,161,232);
+}
+h1{
+    color:red;  
+    text-align: center;
+    font-weight: 800;
+    font-size: 60px;
+}
+.name {
+    font-size: 24pt;
+}
+.Relative{
+    font-size: 100%;
+}
+.box {
+    border: 5px salmon;
+    background-color: brown;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.box2 {
+    border: 5px sandybrown;
+    background-color: blueviolet;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    height: 50px;
+}
+    

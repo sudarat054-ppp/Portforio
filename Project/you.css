@@ -1,0 +1,29 @@
+.work-title{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+
+}
+.work-into{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.work-gallery{
+    margin-bottom: 1.5rem;
+}
+.work-meta{
+    min-width: 1500px;
+    margin: auto;
+    text-align:left ;
+    box-shadow: 0 2px 10px royalblue;
+    border-radius: 10px;
+    padding: 1.5rem;
+    max-width: 1000px;
+    margin-bottom: 10px;
+    
+}
+.work-meta p{
+    margin: 0.5rem;
+}
