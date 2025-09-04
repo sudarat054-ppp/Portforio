@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    /*margin: 20px;*/
+    /*padding: 10px;*/
+}
+.flex-container{
+    display: flex;
+    background-color: rgb(109, 109, 201);
+    flex-direction: row; /*บนลงล่าง*/
+    /* flex-wrap: wrap; */
+    justify-content: center;  /*จะอยู่กึ่งกลาง*/
+    
+}
+.item{
+ background-color: aqua;
+ border: 1px skyblue;
+ width: 200px;
+ margin: 10px;
+ text-align: center;
+ padding: 10px;
+ border-radius: 20px;
+}
+/*.item-2{
+    flex-shrink: 2;การหดตัว
+
+}
+.item-2{
+    flex-grow: 2; /*การขยายตัว 
+}
+    
